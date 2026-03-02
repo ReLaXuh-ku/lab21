@@ -1,0 +1,30 @@
+Zlih Petr Mihailovich
+Programmer
+160000
+20
+22
+13
+Lonshchakov Mikhail Alekseevich
+Programmer
+170000
+20
+22
+13
+Glavnih Boris Evgenyevich
+Elder programmer
+250000
+20
+22
+13
+Chistin Moidodir Svezhevich
+Cleaning manager
+60000
+25
+15
+13
+Uspensky Fedor Petrovich
+Clients manager
+120000
+30
+22
+13
